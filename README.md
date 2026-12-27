@@ -12,6 +12,24 @@
 | [Peach Mail](https://ksda9001.github.io/Y2K-Blog-Templates-Codex/peach/) | 格纹日记本，逐页翻阅信件 · Gingham journal with page turns | [peach](downloads/peach.zip) |
 | [Offset](https://ksda9001.github.io/Y2K-Blog-Templates-Codex/offset/) | 城市杂志，封面故事与可展开摘要 · Print cover and expandable contents | [offset](downloads/offset.zip) |
 
+## 立即开始 / Quick start (no build)
+
+```bash
+git clone https://github.com/ksda9001/Y2K-Blog-Templates-Codex.git
+cd Y2K-Blog-Templates-Codex
+python3 -m http.server 3000 --bind 127.0.0.1
+```
+
+打开 http://127.0.0.1:3000/ ，或从上方下载单套 ZIP。解压后若 ZIP 内仍含模板目录，请进入该目录再运行服务。浏览器应显示模板集（根目录）或该博客（单套目录）；选择任意文章进入正文，在归档搜索其文字并试分类。如果想只发布某一套模板，保留其整套文件，不是单独复制 HTML（JavaScript 关闭时不能显示正常博客）。
+
+Open http://127.0.0.1:3000/ or download an individual ZIP. If the extracted archive contains a template subfolder, enter that folder first. The browser should display the collection or the individual blog. Select a post, read its body, then search for its text and select a category in Archive. For standalone publishing, copy the whole template folder contents, not just HTML; JavaScript is required.
+
+**常见问题 / Troubleshooting**  
+- 空白页：确认 JavaScript 开启，`posts.js` 与 `blog.js` 路径正确；新增文章时用英文逗号分隔对象。 / Blank page: enable JS, check both script paths and commas in the posts array.
+- 旧文章链接打不开：slug 唯一且符合 `#post/slug`；不要在发布后无故重命名。 / Keep slugs unique and stable.
+- 搜索没有找到文章：检查标题、摘要和正文是否在当前模板的 posts.js 数组中，刷新浏览器。 / Confirm the data was added to that template and reload.
+- ZIP 内容没有更新：按下方打包脚本重新生成，并将新截图、下载文件与源码一起同步。 / Rebuild the ZIP and update screenshots after editing.
+
 ## 中文指南
 
 1. 解压一套模板，直接在浏览器中打开其中的 `index.html`。也可以从仓库根目录打开合集。只有从合集带 `?kit` 进入时才会显示返回合集的链接。
